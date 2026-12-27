@@ -181,6 +181,7 @@
 |  |
 | ------- |
 | [2402-meeting-rooms-iii](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/2402-meeting-rooms-iii) |
+| [3894-traffic-signal-color](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -216,6 +217,7 @@
 | [0443-string-compression](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0443-string-compression) |
 | [0686-repeated-string-match](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0686-repeated-string-match) |
 | [1143-longest-common-subsequence](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/1143-longest-common-subsequence) |
+| [3894-traffic-signal-color](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -376,6 +378,7 @@
 | [0445-add-two-numbers-ii](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0445-add-two-numbers-ii) |
 | [0507-perfect-number](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0507-perfect-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
