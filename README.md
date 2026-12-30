@@ -48,6 +48,7 @@
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1572-matrix-diagonal-sum](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/1572-matrix-diagonal-sum) |
 | [1732-find-the-highest-altitude](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/1732-find-the-highest-altitude) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2402-meeting-rooms-iii](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/2402-meeting-rooms-iii) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -71,6 +72,7 @@
 | [0460-lfu-cache](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2402-meeting-rooms-iii](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/2402-meeting-rooms-iii) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Matrix
@@ -217,6 +219,7 @@
 | [0443-string-compression](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0443-string-compression) |
 | [0686-repeated-string-match](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0686-repeated-string-match) |
 | [1143-longest-common-subsequence](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/1143-longest-common-subsequence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
@@ -254,6 +257,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/0347-top-k-frequent-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Ayushi2006Sahu/DSA_Practice/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Quickselect
 |  |
